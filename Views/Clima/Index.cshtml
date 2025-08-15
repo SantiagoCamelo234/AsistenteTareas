@@ -1,0 +1,16 @@
+@{
+    ViewData["Title"] = "Ver Clima";
+}
+
+<h2>Ver Clima</h2>
+
+<form method="post">
+    <label>Temperatura (°C):</label>
+    <input type="number" step="0.1" name="temperatura" required />
+    <button type="submit">Enviar</button>
+</form>
+
+@if (ViewBag.Resultado != null)
+{
+    <p><strong>Resultado:</strong> @ViewBag.Resultado</p>
+}
