@@ -37,6 +37,73 @@ namespace AsistenteTareas.Migrations
 
                     b.ToTable("ClimaRegistros");
                 });
+
+            modelBuilder.Entity("MiAsistenteTareas.Models.ContarRegistro", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime>("Fecha")
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("NumeroLimite")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Secuencia")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("ContarRegistros");
+                });
+
+            modelBuilder.Entity("MiAsistenteTareas.Models.EdadRegistro", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("AñoNacimiento")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("Edad")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<bool>("EsMayorDeEdad")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime>("FechaConsulta")
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("EdadRegistros");
+                });
+
+            modelBuilder.Entity("MiAsistenteTareas.Models.JuegoAdivinar", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime>("Fecha")
+                        .HasColumnType("TEXT");
+
+                    b.Property<bool>("Ganado")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("Intentos")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("NumeroSecreto")
+                        .HasColumnType("INTEGER");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("JuegoAdivinar");
+                });
 #pragma warning restore 612, 618
         }
     }

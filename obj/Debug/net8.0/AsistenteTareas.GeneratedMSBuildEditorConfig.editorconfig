@@ -26,8 +26,20 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = /home/santiago/Desktop/AsistenteTareas
 build_property._RazorSourceGeneratorDebug = 
 
+[/home/santiago/Desktop/AsistenteTareas/Views/Adivinar/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWRpdmluYXIvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [/home/santiago/Desktop/AsistenteTareas/Views/Clima/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xpbWEvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/santiago/Desktop/AsistenteTareas/Views/Contar/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29udGFyL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/santiago/Desktop/AsistenteTareas/Views/Edad/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRWRhZC9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/home/santiago/Desktop/AsistenteTareas/Views/Home/Index.cshtml]

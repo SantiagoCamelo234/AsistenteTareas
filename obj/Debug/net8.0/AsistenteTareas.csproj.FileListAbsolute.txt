@@ -156,3 +156,4 @@
 /home/santiago/Desktop/AsistenteTareas/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
 /home/santiago/Desktop/AsistenteTareas/obj/Debug/net8.0/AsistenteTareas.csproj.AssemblyReference.cache
 /home/santiago/Desktop/AsistenteTareas/obj/Debug/net8.0/AsistenteTareas.csproj.CopyComplete
+/home/santiago/Desktop/AsistenteTareas/obj/Debug/net8.0/AsistenteTareas.sourcelink.json

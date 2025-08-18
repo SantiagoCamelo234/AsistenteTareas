@@ -1,0 +1,12 @@
+<h2>Calcular Edad</h2>
+<form method="post">
+    <label>Año de nacimiento:</label>
+    <input type="number" name="añoNacimiento" required />
+    <button type="submit">Calcular</button>
+</form>
+
+@if (ViewBag.Edad != null)
+{
+    <p>Tu edad aproximada es: <strong>@ViewBag.Edad</strong></p>
+    <p>@ViewBag.Mensaje</p>
+}

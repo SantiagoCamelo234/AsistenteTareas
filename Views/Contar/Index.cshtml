@@ -1,0 +1,11 @@
+<h2>Contar del 1 al X</h2>
+<form method="post">
+    <label>Número X:</label>
+    <input type="number" name="numero" required />
+    <button type="submit">Contar</button>
+</form>
+
+@if (ViewBag.Secuencia != null)
+{
+    <p><strong>Secuencia:</strong> @ViewBag.Secuencia</p>
+}
